@@ -522,6 +522,9 @@ body{font-size:17px}
 @media (max-width:1100px){
   .case,.case--flip{grid-template-columns:1fr}
   .case--flip .case__media{order:0}
+  .about{grid-template-columns:1fr}
+  .about__photo{max-width:440px;margin:0 auto}
+  .float--status{display:none}
   .flow{grid-template-columns:1fr 1fr}
   .process{grid-template-columns:repeat(3,1fr)}
   .services{grid-template-columns:1fr 1fr}
@@ -530,6 +533,7 @@ body{font-size:17px}
   .paths{grid-template-columns:1fr}
   .metrics{gap:22px}
   .case__media{min-height:360px;padding:28px 12px}
+  .about__photo{max-width:320px}
   .case__dl div{grid-template-columns:1fr;gap:4px}
   .flow,.services,.faq{grid-template-columns:1fr}
   .process{grid-template-columns:1fr 1fr}
@@ -541,6 +545,12 @@ body{font-size:17px}
 .contact__grid>*,.case>*{min-width:0}
 .facts dd{overflow-wrap:anywhere}
 @media (max-width:640px){.facts--contact div{flex-direction:column;gap:4px}.facts--contact dd{text-align:left}}
+/* responsive (29 nov): áreas táctiles ≥44 px sin cambiar el aspecto */
+.facts a{display:inline-block;padding:11px 0;margin:-11px 0}
+.lang,.menu-btn{position:relative}
+.lang::after,.menu-btn::after{content:"";position:absolute;inset:-6px}
+/* franja del stack alineada con la columna de contenido en pantallas anchas */
+.strip{padding-left:max(var(--pad),calc((100% - 1440px) / 2 + var(--pad)))}
 
 /* ===== v3.1 · Demo interactiva de la portada ===== */
 .hero__scene{display:flex;align-items:center;justify-content:center;perspective:1400px}
@@ -599,6 +609,8 @@ body{font-size:17px}
 .float--status{bottom:18%;left:2%}
 @media (max-width:1100px){.hero__scene{height:auto;min-height:0;padding:30px 0}}
 @media (max-width:640px){.demo__phone{width:270px;height:560px;transform:none}.float--status{display:none}}
+/* tablet horizontal / 1024: portada en dos columnas (texto + demo) */
+@media (min-width:900px) and (max-width:1100px){.hero__inner{grid-template-columns:1.15fr .85fr}.hero__scene{padding:0}.demo__phone{width:280px;height:580px}}
 @media (prefers-reduced-motion:reduce){.d-view{animation:none}}
 
 /* ===== v3.1 · Proyectos con scroll cinemático (escritorio) ===== */
