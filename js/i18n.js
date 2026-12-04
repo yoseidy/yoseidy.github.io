@@ -54,7 +54,7 @@
     'wk.note': '// every screen is a real screenshot of the published apps',
     'wr.t1': 'I write', 'wr.t2': 'about code', 'wr.meta': 'medium · nov 27 2025 · flutter (in Spanish)', 'wr.sum': 'Display name, package name and bundle ID: the safe way to change them without breaking the project.', 'wr.go': 'Read article ↗', 'wr.next': 'coming soon', 'wr.nt': 'Flutter, architecture and building with AI agents', 'wr.more': 'See all on Medium ↗',
     'cv.k': '09 · RESUME', 'cv.t1': 'Download my', 'cv.lead': 'Three versions by role. They download in the language you’re viewing the page in.',
-    'cv.fs': 'Mobile, frontend and backend: the full profile.', 'cv.mb': 'iOS/Android apps, architecture and publishing.', 'cv.fe': 'Vue 3, Angular, dashboards and real time.', 'cv.dl': 'Download ↓',
+    'cv.fs': 'Mobile, frontend and backend: the full profile.', 'cv.mb': 'Flutter iOS/Android apps plus Vue and Angular web frontend.', 'cv.fe': 'Vue 3, Angular, dashboards and real time.', 'cv.dl': 'Download ↓',
     'ct.k': '11 · CONTACT', 'ct.t1': 'Shall we build', 'ct.t2': 'something?', 'ct.name': 'Name', 'ct.msg': 'Message', 'ct.send': 'Send message →',
     'ct.type': 'How can I help?', 'ct.o1': 'A new app', 'ct.o2': 'Publish my app on the App Store / Google Play', 'ct.o3': 'Web panel or API', 'ct.o4': 'Improve or maintain an existing app', 'ct.o5': 'Job offer', 'ct.o6': 'Something else',
     'ct.msgph': 'Tell me about your idea, timeline and anything you have in mind…', 'ct.call': 'I’d prefer a call or video call', 'ct.when': 'Day and time that works for you', 'ct.phone': 'WhatsApp or phone (optional)', 'ct.tz': 'Colombia time (UTC−5). I’ll confirm by email or WhatsApp.',
